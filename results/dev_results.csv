@@ -1,0 +1,34 @@
+task,items,system,weights,bertscore_f1,bleu,rouge_l
+qa,100,Qwen2.5-Omni-3B starter baseline,open,0.4854,0.26,0.0260
+qa,100,Qwen2.5-Omni-3B + short answers + stopping + 8 random examples,open,0.5469,2.70,0.0727
+qa,100,Qwen2.5-VL-7B (8 random examples),open,0.5609,7.19,0.1000
+qa,100,Gemma-3-4B (8 random examples),open,0.5787,4.96,0.1420
+qa,100,Gemma-3-12B (8 random examples),open,0.6191,17.32,0.2485
+qa,100,Qwen2.5-VL-7B (8 similar-question examples),open,0.6410,13.94,0.2363
+qa,100,Gemma-3-4B (8 similar-question examples),open,0.6628,19.58,0.2807
+qa,100,Gemma-3-12B (8 similar-question examples),open,0.6986,23.73,0.3736
+qa,100,Gemma-3-12B think route,open,0.6852,26.05,0.3551
+qa,100,MBR over Gemma-12B + Gemma-4B + Qwen-7B,open,0.7194,26.70,0.4063
+qa,100,Gemini 3.5 Flash-Lite,closed,0.8361,44.93,0.6956
+qa,100,Gemini 3.5 Flash-Lite think route,closed,0.8407,44.55,0.6759
+qa,100,Gemini 3.5 Flash-Lite second run,closed,0.8271,41.62,0.6830
+qa,100,Gemini 3.5 Flash-Lite + answer normalisation,closed,0.8438,47.63,0.6956
+qa,100,MBR over 3 Gemini 3.5 Flash-Lite runs,closed,0.8531,46.36,0.7349
+qa,100,Gemini 3.5 Flash-Lite + image-neighbour examples,closed,0.8669,52.83,0.7240
+qa,100,Gemini 3.6 Flash (no examples),closed,0.8568,53.10,0.7636
+qa,100,Gemini 3.6 Flash,closed,0.8951,57.24,0.8290
+qa,100,Gemma 4 31B + image-neighbour examples + normalisation,open,0.8539,47.55,0.7075
+qa,100,"Gemma 4 31B, no examples (+ normalisation)",open,0.811,,
+qa,100,"Gemma 4 31B, no image, 8 similar-question examples (+ normalisation)",open,0.727,,
+qa,1000,Gemini 3.5 Flash-Lite,closed,0.8387,46.88,0.6899
+qa,1000,Gemini 3.5 Flash-Lite think route,closed,0.8271,46.82,0.6710
+qa,1000,Gemini 3.6 Flash,closed,0.8892,55.41,0.8113
+qa,1000,Gemini 3.6 Flash + answer normalisation,closed,0.8911,55.32,0.8163
+qa,1000,Gemini 3.6 Flash + image-neighbour examples,closed,0.8917,56.36,0.8137
+qa,1000,Gemini 3.6 Flash + image-neighbour examples + normalisation,closed,0.8943,56.20,0.8217
+qa,1000,Gemma 4 31B + image-neighbour examples + normalisation,open,0.8561,48.38,0.7320
+sqa,100,Gemini 3.5 Flash-Lite with raw audio,closed,0.6225,9.00,0.2622
+sqa,1000,Whisper + Gemini 3.5 Flash-Lite,closed,0.8323,45.19,0.6837
+sqa,1000,Whisper + Gemini 3.6 Flash + image-neighbour examples,closed,0.8869,54.39,0.8044
+sqa,1000,Whisper + Gemini 3.6 Flash + image-neighbour examples + normalisation,closed,0.8889,53.89,0.8124
+sqa,1000,Whisper + Gemma 4 31B + image-neighbour examples + normalisation,open,0.8523,44.87,0.7098

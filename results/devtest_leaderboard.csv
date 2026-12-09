@@ -1,0 +1,7 @@
+task,system,weights,bertscore_f1,bertscore_p,bertscore_r,bleu,rouge_l,rank_at_submission
+sqa,Whisper + Gemini 3.5 Flash-Lite,closed,0.8211,0.8191,0.8281,40.7748,0.6495,2 (superseded; closed model)
+qa,Gemini 3.5 Flash-Lite,closed,0.8347,0.8338,0.8402,43.6838,0.6909,2 (superseded; closed model)
+sqa,Whisper + Gemini 3.6 Flash + image-neighbour examples + normalisation,closed,0.8809,0.8843,0.8813,52.1750,0.7979,1 (superseded; closed model)
+qa,Gemini 3.6 Flash + image-neighbour examples + normalisation,closed,0.8863,0.8897,0.8861,52.6194,0.8092,1 (superseded; closed model)
+sqa,Whisper + Gemma 4 31B + image-neighbour examples + normalisation,open,0.8496,0.8525,0.8508,43.5512,0.7162,1
+qa,Gemma 4 31B + image-neighbour examples + normalisation,open,0.8595,0.8646,0.8584,44.9837,0.7351,1

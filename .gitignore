@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+outputs/
+mmcqa/
+*.npy
+*.zip
+log_*.txt
+gold_*.jsonl
+.env
+kaggle.json
